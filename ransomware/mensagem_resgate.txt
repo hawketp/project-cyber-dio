@@ -1,0 +1,36 @@
+================================================================
+                   AVISO DE SEQUESTRO DE DADOS
+               (SIMULACAO EDUCACIONAL - LABORATORIO)
+================================================================
+
+ATENCAO: Seus arquivos neste laboratorio foram criptografados.
+
+Este e um exercício acadêmico de ciberseguranca. Nenhum dado real
+foi comprometido e todos os arquivos podem ser restaurados usando
+a chave armazenada localmente no proprio laboratorio.
+
+O que aconteceu:
+  - Os arquivos da pasta arquivos_teste/ foram cifrados com o
+    algoritmo Fernet (criptografia simetrica).
+  - Cada arquivo recebeu a extensao ".criptografado".
+  - A chave de descriptografacao esta armazenada em arquivo local
+    dentro do laboratorio (ransomware/chave.secret).
+
+Como recuperar seus arquivos:
+  1. Execute o simulador: python ransomware/simulacao.py
+  2. Escolha a opcao "4 - Descriptografar arquivos de teste".
+  3. Informe a chave armazenada localmente.
+  4. Os arquivos serao restaurados ao estado original.
+
+IMPORTANTE:
+  - Esta simulacao NAO envia chaves ou dados pela internet.
+  - Esta simulacao NAO modifica arquivos fora do laboratorio.
+  - Esta ferramenta e exclusiva para fins educacionais.
+  - Em um ataque real de ransomware, NAO pague resgate.
+    Procure profissionais de seguranca e restaure por backup.
+
+================================================================
+         Laboratorio de Ciberseguranca - Desafio DIO
+                 Uso exclusivamente educacional
+================================================================
+

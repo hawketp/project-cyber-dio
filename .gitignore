@@ -1,0 +1,75 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+lib/
+lib64/
+sdist/
+var/
+wheels/
+share/
+python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- Ambiente virtual ---
+.venv/
+venv/
+ENV/
+env/
+.venv/
+
+# --- Windows ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# --- VS Code / IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Lab de ciberseguranca: dados gerados nao sao commitados ---
+# Chave criptografica (nunca publicar)
+chave.secret
+ransomware/chave.secret
+
+# Arquivos de teste gerados (o programa cria; mantemos a pasta com .gitkeep)
+ransomware/arquivos_teste/*.txt
+ransomware/arquivos_teste/*.criptografado
+
+# Logs reais do keylogger (nao publicar)
+keylogger/logs/registro.txt
+keylogger/logs/*.txt
+
+# Evidencias de capturas de tela (manter .gitkeep apenas)
+evidencias/*.png
+evidencias/*.jpg
+evidencias/*.jpeg
+evidencias/*.gif
+evidencias/*.bmp
+
+# Ambiente / variaveis de ambiente (senhas e chaves)
+.env
+
+# Cache e temporarios
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
