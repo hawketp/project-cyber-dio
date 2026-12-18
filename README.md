@@ -297,11 +297,10 @@ Detalhes em `defesa/medidas_preventivas.md` e `defesa/deteccao_e_mitigacao.md`.
 
 ## ⚖️ Aviso de uso exclusivamente educacional
 
-Este projeto foi desenvolvido exclusivamente para fins educacionais e
-academicos (Desafio DIO). Nao utilize os conceitos aqui demonstrados para
-acessar, cifrar, capturar teclado ou danificar sistemas de terceiros sem
-autorizacao expressa. O uso indevido de tecnicas de ciberseguranca pode ser
-ilegal e eticamente inaceitavel.
+Esse projeto é só pra estudo e pra entregar o desafio da DIO.
+Não use o que tá aqui pra atacar, cifrar ou capturar teclado de ninguém sem
+autorização. Usar técnicas de cibersegurança de forma indevida pode ser
+ilegal e não é ético.
 
 ---
 

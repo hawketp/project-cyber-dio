@@ -5,7 +5,7 @@
 
 ATENCAO: Seus arquivos neste laboratorio foram criptografados.
 
-Este e um exercício acadêmico de ciberseguranca. Nenhum dado real
+Este e um exercicio academico de ciberseguranca. Nenhum dado real
 foi comprometido e todos os arquivos podem ser restaurados usando
 a chave armazenada localmente no proprio laboratorio.
 
