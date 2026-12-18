@@ -218,4 +218,14 @@ def opcao_listar() -> None:
 
 
 if __name__ == "__main__":
-    menu()
+    try:
+        menu()
+    except (EOFError, KeyboardInterrupt):
+        print("\nEntrada não disponível ou encerrado pelo usuário.")
+    except Exception as exc:  # pragma: no cover - evita fechar sozinho em duplo clique
+        print(f"\n[ERRO INESPERADO] {exc}")
+    finally:
+        try:
+            input("\nPressione ENTER para sair...")
+        except (EOFError, KeyboardInterrupt):
+            pass
